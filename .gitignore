@@ -1,0 +1,17 @@
+# Credenciais e segredos
+.env
+*.env
+secrets/
+*.pem
+*.key
+
+# Logs locais
+*.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
